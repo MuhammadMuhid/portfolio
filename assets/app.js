@@ -4,15 +4,15 @@ const { useEffect, useLayoutEffect, useRef, useState } = React;
 const gsap = window.gsap, ScrollTrigger = window.ScrollTrigger, ScrollToPlugin = window.ScrollToPlugin;
 const profile = {
     name: 'Muhammad Muhid',
-    role: 'Software Engineer',
+    role: 'Full Stack Developer',
     email: 'muhammadmuhid42@gmail.com',
     phone: '+92 315 2091610',
     phoneHref: 'tel:+923152091610',
     linkedin: 'https://www.linkedin.com/in/muhammad-muhid-595151262/',
     resume: './Muhammad-Muhid-Resume.pdf',
     photo: './images/muhammad-muhid.jpg',
-    summary: 'Software Engineer involved in maintaining internal business dashboards, workflow automation, and business system integrations. Experienced with Zapier, GoHighLevel, webhooks, and AI-assisted software development.',
-    introduction: 'I started in WordPress and front-end development. Today, I work on business dashboards, software integrations, and automation solutions - connecting the interface to the systems behind it.',
+    summary: 'Full Stack Developer building SaaS products, business platforms and the automations behind them, with Next.js, Supabase, webhooks, Zapier and GoHighLevel.',
+    introduction: 'I started in WordPress and front-end development. Today I work across the full stack: SaaS products, Next.js and Supabase apps, APIs, webhooks and the automations that connect them.',
 };
 const migrationMetrics = [
     { value: 47, digits: 2, label: 'Database tables', detail: 'Migrated from the legacy platform' },
@@ -90,7 +90,7 @@ const projects = [
         description: 'A live PHP/MySQL business intelligence platform, moved to Next.js and Supabase with no downtime and every dashboard figure checked against the old system.',
         tools: ['Next.js', 'Supabase', 'Webhooks', 'Zapier'],
         note: 'Internal platform / private implementation',
-        context: 'Maintaining and modernizing the internal business intelligence platform as Software Engineer at Thecwaly.',
+        context: 'Maintaining and modernizing the internal business intelligence platform as Full Stack Developer at Contractor Tech Support.',
         contributions: [
             'Migrated 47 tables, 28 webhooks and 7 scheduled jobs from PHP/MySQL to Next.js and Supabase with no downtime.',
             'Reconciled dashboard figures against the legacy system before cutover to confirm parity.',
@@ -126,27 +126,34 @@ const projects = [
     },
 ];
 const experience = [
-    { role: 'Software Engineer', company: 'Thecwaly', dates: 'JUL 2026 - PRESENT', summary: 'Internal business dashboards, workflow automation, and integrations.', items: [
-            'Migrated the live internal BI platform from PHP/MySQL to Next.js and Supabase, covering 47 tables, 28 webhooks, and 7 scheduled jobs.',
-            'Verified dashboard parity, investigated webhook failures, and built a credentials admin panel with server-side token masking.',
-            'Maintain Zapier and GoHighLevel data pipelines, with AI-assisted implementation, testing, and verification.'
+    { role: 'Full Stack Developer', company: 'Contractor Tech Support', dates: 'JUL 2026 - PRESENT', summary: 'SaaS products, internal business platforms, APIs and workflow automation.', items: [
+            'Migrated a live internal BI platform from PHP/MySQL to Next.js and Supabase, covering 47 tables, 28 webhooks and 7 scheduled jobs, with no downtime.',
+            'Reconciled every dashboard figure against the legacy system before cutover, traced silent webhook failures and stopped a backfill built on corrupt source data.',
+            'Built and launched SaaS products end to end, including AI Suite, SalonBooker AI and GymGrow AI: sales pages, a custom checkout, plans with free trials and automatic account setup.',
+            'Built voice AI and speed-to-lead workflows, field service pipelines and versioned snapshots that every new customer account receives.',
+            'Built an admin panel for Facebook API accounts and credentials with server-side token masking, and maintain the Zapier and GoHighLevel data pipelines.'
         ] },
-    { role: 'CMS Developer', company: 'HZ Tech', dates: 'FEB 2026 - JUN 2026', summary: 'Responsive WordPress, Shopify, and GoHighLevel implementation.', items: [
-            'Built responsive websites from Figma and PSD designs using Elementor, Divi, Kadence, WPBakery, HTML, CSS, and JavaScript.',
-            'Integrated ACF with PHP for dynamic content and custom post types; developed forms with Forminator.',
-            'Built GoHighLevel landing page sections and customized Shopify themes.'
+    { role: 'CMS Developer', company: 'HZ Tech', dates: 'FEB 2026 - JUN 2026', summary: 'Responsive websites from Figma and PSD designs across WordPress, Shopify and GoHighLevel.', items: [
+            'Designed and customized responsive websites with Elementor, Divi, Kadence, WPBakery, HTML, CSS and JavaScript, based on Figma and PSD designs.',
+            'Integrated Advanced Custom Fields with PHP to create and manage dynamic content for custom post types.',
+            'Developed and managed forms with Forminator.',
+            'Built GoHighLevel landing page sections to match design requirements, and customized Shopify themes for layout and page functionality.'
         ] },
-    { role: 'WordPress Developer', company: 'KGT Global', dates: 'SEP 2025 - FEB 2026', summary: 'Responsive websites, dynamic content, and WooCommerce.', items: [
-            'Designed and customized websites using Elementor and Divi Builder.',
-            'Integrated ACF and Dynamic Content for custom post types in the Theme Builder.',
-            'Worked with WooCommerce products, categories, product page customization, and WordPress plugins.'
+    { role: 'WordPress Developer', company: 'KGT Global', dates: 'SEP 2025 - FEB 2026', summary: 'Pixel-perfect WordPress websites, dynamic content and WooCommerce stores.', items: [
+            'Designed and customized websites with Elementor and Divi Builder, with pixel-perfect, responsive layouts.',
+            'Integrated ACF and Dynamic Content to manage custom post types such as Posts and Projects in the Theme Builder.',
+            'Worked with WooCommerce for product uploads, category setup and product page customization.',
+            'Configured key WordPress plugins, including WooCommerce, ACF and Forminator.'
         ] }
 ];
+
 const skillGroups = [
-    { name: 'Interfaces', label: 'WEB & FRONT END', tools: ['WordPress', 'HTML5', 'CSS3', 'JavaScript', 'Bootstrap', 'Tailwind CSS', 'Next.js'], description: 'Responsive interfaces, dynamic content, and the front end of business systems.' },
-    { name: 'Automation', label: 'CONNECTED SYSTEMS', tools: ['Zapier', 'GoHighLevel', 'Webhooks', 'Close CRM'], description: 'Business workflows and integrations that connect the tools behind the interface.' },
-    { name: 'Data & delivery', label: 'PLATFORMS & LANGUAGES', tools: ['Supabase', 'SQL', 'Python', 'C#', 'C++', 'Git', 'GitHub', 'Vercel', 'cPanel'], description: 'The data, programming, and delivery tools behind my development work.' }
+    { name: 'Front end', label: 'INTERFACES', tools: ['React', 'Next.js', 'JavaScript (ES6+)', 'HTML5', 'CSS3', 'Tailwind CSS', 'Bootstrap', 'WordPress', 'Shopify'], description: 'Responsive interfaces, from marketing sites and checkouts to dashboards and admin panels.' },
+    { name: 'Back end & data', label: 'SERVER & DATABASE', tools: ['Supabase', 'PostgreSQL', 'MySQL', 'SQL', 'PHP', 'REST APIs', 'Webhooks', 'Scheduled jobs'], description: 'Databases, APIs and server-side logic, including live migrations and secure credential handling.' },
+    { name: 'Automation & SaaS', label: 'CONNECTED SYSTEMS', tools: ['GoHighLevel', 'SaaS mode', 'Voice AI', 'Zapier', 'Close CRM'], description: 'SaaS plans, checkouts, voice agents and the workflows that run a business on its own.' },
+    { name: 'Languages & delivery', label: 'TOOLS & PLATFORMS', tools: ['Python', 'C#', 'C++', 'Git', 'GitHub', 'VS Code', 'Vercel', 'cPanel'], description: 'The languages and delivery tools behind shipping and maintaining real products.' }
 ];
+
 const academicProjects = [
     { name: 'School Management System', tools: 'C# / SQL SERVER', text: 'Developed a school management system using SQL Server and C#, featuring a user-friendly interface and data validation mechanisms.' },
     { name: 'Network University Management System', tools: 'CISCO PACKET TRACER', text: 'Created a network topology using hierarchical network design, correct device cabling, VLANs, port assignments, subnetting, and IP addressing.' }
@@ -341,7 +348,7 @@ function Seal() {
             React.createElement("defs", null,
                 React.createElement("path", { id: "seal-circle", d: "M70 70m-50 0a50 50 0 1 1 100 0a50 50 0 1 1-100 0" })),
             React.createElement("text", null,
-                React.createElement("textPath", { href: "#seal-circle", textLength: "309", lengthAdjust: "spacing" }, "SOFTWARE / SYSTEMS / AUTOMATION / "))),
+                React.createElement("textPath", { href: "#seal-circle", textLength: "309", lengthAdjust: "spacing" }, "FULL STACK / SAAS / AUTOMATION / "))),
         React.createElement(Cross, null));
 }
 function Brand() {
@@ -418,7 +425,7 @@ function Hero() {
             React.createElement("div", { className: "hero-content" },
                 React.createElement("div", { className: "eyebrow hero-eyebrow", "data-hero-fade": true },
                     React.createElement("span", { className: "little-dot" }),
-                    "SOFTWARE ENGINEER / WEB & AUTOMATION"),
+                    "FULL STACK DEVELOPER / SAAS & AUTOMATION"),
                 React.createElement("h1", { id: "hero-title", className: "hero-title", "aria-label": "Muhammad Muhid" },
                     React.createElement(MaskedWord, null, "MUHAMMAD"),
                     React.createElement(MaskedWord, { className: "accent" },
@@ -431,7 +438,7 @@ function Hero() {
                         "More ",
                         React.createElement("em", null, "meaningful systems.")),
                     React.createElement("p", { className: "hero-description" },
-                        "I build SaaS products, websites, business dashboards,",
+                        "I build SaaS products, web apps, business dashboards,",
                         React.createElement("br", { className: "desktop-break" }),
                         " and the automations that connect them.")),
                 React.createElement("div", { className: "hero-buttons", "data-hero-fade": true },
@@ -459,13 +466,13 @@ function Hero() {
 }
 function Marquee() {
     const set = React.createElement(React.Fragment, null,
-        React.createElement("span", null, "WEB DEVELOPMENT"),
+        React.createElement("span", null, "FULL STACK DEVELOPMENT"),
         React.createElement(Cross, null),
-        React.createElement("span", null, "BUSINESS SYSTEMS"),
+        React.createElement("span", null, "SAAS PRODUCTS"),
         React.createElement(Cross, null),
         React.createElement("span", null, "WORKFLOW AUTOMATION"),
         React.createElement(Cross, null));
-    return React.createElement("div", { className: "marquee", "aria-label": "Web development, business systems, workflow automation" },
+    return React.createElement("div", { className: "marquee", "aria-label": "Full stack development, SaaS products, workflow automation" },
         React.createElement("div", { className: "marquee-track", "aria-hidden": "true" },
             React.createElement("div", { className: "marquee-set" }, set),
             React.createElement("div", { className: "marquee-set" }, set)));
@@ -487,12 +494,12 @@ function About() {
                     ' '))),
                 React.createElement("div", { className: "about-description", "data-reveal": true },
                     React.createElement("p", null, profile.introduction),
-                    React.createElement("p", null, "I work with AI-assisted development tools, while keeping implementation, testing, and verification part of the process. A good-looking interface should have dependable work behind it.")),
+                    React.createElement("p", null, "I own the work from the database to the screen, and I keep testing and verification part of every release. A good-looking interface should have dependable work behind it.")),
                 React.createElement("div", { className: "currently", "data-reveal": true },
                     React.createElement("span", { className: "little-dot" }),
                     React.createElement("span", null,
-                        "Software Engineer at ",
-                        React.createElement("strong", null, "Thecwaly")),
+                        "Full Stack Developer at ",
+                        React.createElement("strong", null, "Contractor Tech Support")),
                     React.createElement("a", { href: "#experience", "aria-label": "Read my experience" },
                         React.createElement(Arrow, null))))),
         React.createElement("div", { className: "metric-heading" },
@@ -720,7 +727,7 @@ function Experience() {
                         "ALWAYS",
                         React.createElement("br", null),
                         React.createElement("em", null, "learning.")),
-                    React.createElement("p", null, "From WordPress websites to business systems and automation."),
+                    React.createElement("p", null, "From WordPress websites to full stack SaaS products and automation."),
                     React.createElement("a", { className: "text-link", href: profile.resume, download: true },
                         "Read the full resume ",
                         React.createElement(Arrow, null))),
