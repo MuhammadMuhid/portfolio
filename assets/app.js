@@ -4,15 +4,15 @@ const { useEffect, useLayoutEffect, useRef, useState } = React;
 const gsap = window.gsap, ScrollTrigger = window.ScrollTrigger, ScrollToPlugin = window.ScrollToPlugin;
 const profile = {
     name: 'Muhammad Muhid',
-    role: 'Full Stack Developer',
+    role: 'Software Engineer',
     email: 'muhammadmuhid42@gmail.com',
     phone: '+92 315 2091610',
     phoneHref: 'tel:+923152091610',
     linkedin: 'https://www.linkedin.com/in/muhammad-muhid-595151262/',
     resume: './Muhammad-Muhid-Resume.pdf',
     photo: './images/muhammad-muhid.jpg',
-    summary: 'Full Stack Developer building SaaS products, business platforms and the automations behind them, with Next.js, Supabase, webhooks, Zapier and GoHighLevel.',
-    introduction: 'I started in WordPress and front-end development. Today I work across the full stack: SaaS products, Next.js and Supabase apps, APIs, webhooks and the automations that connect them.',
+    summary: 'Software Engineer building SaaS products, business platforms and the automations behind them, with Next.js, Supabase, webhooks, Zapier and GoHighLevel.',
+    introduction: 'I started in WordPress and front-end development. Today I build SaaS products, Next.js and Supabase apps, APIs, webhooks and the automations that connect them.',
 };
 const migrationMetrics = [
     { value: 47, digits: 2, label: 'Database tables', detail: 'Migrated from the legacy platform' },
@@ -90,7 +90,7 @@ const projects = [
         description: 'A live PHP/MySQL business intelligence platform, moved to Next.js and Supabase with no downtime and every dashboard figure checked against the old system.',
         tools: ['Next.js', 'Supabase', 'Webhooks', 'Zapier'],
         note: 'Internal platform / private implementation',
-        context: 'Maintaining and modernizing the internal business intelligence platform as Full Stack Developer at Contractor Tech Support.',
+        context: 'Maintaining and modernizing the internal business intelligence platform as Software Engineer at Contractor Tech Support.',
         contributions: [
             'Migrated 47 tables, 28 webhooks and 7 scheduled jobs from PHP/MySQL to Next.js and Supabase with no downtime.',
             'Reconciled dashboard figures against the legacy system before cutover to confirm parity.',
@@ -126,12 +126,16 @@ const projects = [
     },
 ];
 const experience = [
-    { role: 'Full Stack Developer', company: 'Contractor Tech Support', dates: 'JUL 2026 - PRESENT', summary: 'SaaS products, internal business platforms, APIs and workflow automation.', items: [
+    { role: 'Software Engineer', company: 'Contractor Tech Support', dates: 'JUL 2026 - PRESENT', summary: 'SaaS products, internal business platforms, APIs and workflow automation, built and maintained end to end.', items: [
             'Migrated a live internal BI platform from PHP/MySQL to Next.js and Supabase, covering 47 tables, 28 webhooks and 7 scheduled jobs, with no downtime.',
             'Reconciled every dashboard figure against the legacy system before cutover, traced silent webhook failures and stopped a backfill built on corrupt source data.',
-            'Built and launched SaaS products end to end, including AI Suite, SalonBooker AI and GymGrow AI: sales pages, a custom checkout, plans with free trials and automatic account setup.',
-            'Built voice AI and speed-to-lead workflows, field service pipelines and versioned snapshots that every new customer account receives.',
-            'Built an admin panel for Facebook API accounts and credentials with server-side token masking, and maintain the Zapier and GoHighLevel data pipelines.'
+            'Built an admin panel for Facebook API accounts and credentials, with server-side token masking.',
+            'Built and launched AI Suite, a SaaS product for contractors: sales page, multi-step checkout, SaaS plans with a 14-day trial and automatic account setup for every purchase.',
+            'Set up the AI voice receptionist and a speed-to-lead workflow that texts and calls every new lead within about a minute, plus estimate, invoice, review and recurring-job workflows.',
+            'Built SalonBooker AI for salons and spas and GymGrow AI for gyms, each with its own interactive sales page, AI chat, booking and reminder workflows, and plan on the shared checkout.',
+            'Built Sales Coach, a desktop app for Windows and Mac that transcribes live sales calls, suggests the next line to the rep only, and writes a summary after every call.',
+            'Packaged each product as a versioned snapshot, tested it in fresh accounts, and wrote setup guides and video walkthroughs for customers.',
+            'Built and maintain the Zapier and GoHighLevel automations that feed the data pipelines.'
         ] },
     { role: 'CMS Developer', company: 'HZ Tech', dates: 'FEB 2026 - JUN 2026', summary: 'Responsive websites from Figma and PSD designs across WordPress, Shopify and GoHighLevel.', items: [
             'Designed and customized responsive websites with Elementor, Divi, Kadence, WPBakery, HTML, CSS and JavaScript, based on Figma and PSD designs.',
@@ -154,10 +158,6 @@ const skillGroups = [
     { name: 'Languages & delivery', label: 'TOOLS & PLATFORMS', tools: ['Python', 'C#', 'C++', 'Git', 'GitHub', 'VS Code', 'Vercel', 'cPanel'], description: 'The languages and delivery tools behind shipping and maintaining real products.' }
 ];
 
-const academicProjects = [
-    { name: 'School Management System', tools: 'C# / SQL SERVER', text: 'Developed a school management system using SQL Server and C#, featuring a user-friendly interface and data validation mechanisms.' },
-    { name: 'Network University Management System', tools: 'CISCO PACKET TRACER', text: 'Created a network topology using hierarchical network design, correct device cabling, VLANs, port assignments, subnetting, and IP addressing.' }
-];
 (function(){if(document.getElementById('pa-styles'))return;var st=document.createElement('style');st.id='pa-styles';st.textContent='/* Product artwork (SaaS products) */\n.product-art{height:100%;position:relative;overflow:hidden;background:var(--pa-bg);color:var(--pa-ink);background-image:linear-gradient(var(--pa-grid) 1px,transparent 1px),linear-gradient(90deg,var(--pa-grid) 1px,transparent 1px);background-size:38px 38px}.product-art-sand{--pa-bg:#efc2a3;--pa-ink:#2b1d14;--pa-grid:rgba(110,50,20,.08);--pa-card:rgba(255,248,242,.78);--pa-accent:#a3461f}.product-art-rose{--pa-bg:#dcbcb4;--pa-ink:#3d2522;--pa-grid:rgba(100,40,40,.07);--pa-card:rgba(255,247,245,.78);--pa-accent:#93453d}.product-art-steel{--pa-bg:#a9bdb0;--pa-ink:#16261d;--pa-grid:rgba(20,50,30,.08);--pa-card:rgba(244,249,245,.78);--pa-accent:#2f5d45}.product-art-night{--pa-bg:#20261f;--pa-ink:#ecefe6;--pa-grid:rgba(235,240,225,.05);--pa-card:rgba(255,255,255,.06);--pa-accent:#e99b76}.pa-headline{position:absolute;left:30px;right:30px;top:15%;font-size:clamp(24px,2.35vw,36px);line-height:1.02;letter-spacing:-.055em;font-weight:500}.pa-headline em{color:var(--pa-accent);font-size:1.04em}.pa-stack{position:absolute;left:30px;right:30px;bottom:48px;display:grid;gap:7px}.pa-row{display:grid;grid-template-columns:24px 1fr auto;align-items:center;gap:12px;background:var(--pa-card);border:1px solid rgba(0,0,0,.07);border-radius:7px;padding:8px 12px;margin-left:calc(var(--i) * 16px);box-shadow:0 10px 24px rgba(20,20,10,.07);backdrop-filter:blur(6px)}.product-art-night .pa-row{border-color:rgba(255,255,255,.1)}.pa-row b{display:block;font-size:12px;font-weight:500;letter-spacing:-.01em;line-height:1.3}.pa-row small{display:block;font-size:9px;line-height:1.4;opacity:.72}.pa-row i{font-style:normal;font-size:6.5px;letter-spacing:.12em;border:1px solid currentColor;border-radius:20px;padding:2px 7px;opacity:.75;white-space:nowrap}.pa-k{font-size:8px;opacity:.6;letter-spacing:.06em}.pa-row:first-child .pa-k{color:var(--pa-accent);opacity:1}\n@media(max-height:830px) and (min-width:901px){.pa-headline{font-size:clamp(22px,2.1vw,30px);top:14%}.pa-row{padding:6px 11px}.pa-stack{gap:5px}}\n@media(max-width:900px){.pa-headline{font-size:26px;left:22px;right:22px}.pa-stack{left:20px;right:20px;bottom:42px}.pa-row{margin-left:calc(var(--i) * 10px);gap:9px;padding:7px 10px}.pa-row b{font-size:11px}.pa-row small{font-size:8px}}\n@media(max-width:600px){.pa-headline{font-size:27px;left:23px;top:16%}.pa-stack{left:20px;right:20px;bottom:38px;gap:6px}}';document.head.appendChild(st);})();
 gsap.registerPlugin(ScrollTrigger, ScrollToPlugin);
 function navigateTo(target, enabled) {
@@ -348,7 +348,7 @@ function Seal() {
             React.createElement("defs", null,
                 React.createElement("path", { id: "seal-circle", d: "M70 70m-50 0a50 50 0 1 1 100 0a50 50 0 1 1-100 0" })),
             React.createElement("text", null,
-                React.createElement("textPath", { href: "#seal-circle", textLength: "309", lengthAdjust: "spacing" }, "FULL STACK / SAAS / AUTOMATION / "))),
+                React.createElement("textPath", { href: "#seal-circle", textLength: "309", lengthAdjust: "spacing" }, "SOFTWARE / SAAS / AUTOMATION / "))),
         React.createElement(Cross, null));
 }
 function Brand() {
@@ -425,7 +425,7 @@ function Hero() {
             React.createElement("div", { className: "hero-content" },
                 React.createElement("div", { className: "eyebrow hero-eyebrow", "data-hero-fade": true },
                     React.createElement("span", { className: "little-dot" }),
-                    "FULL STACK DEVELOPER / SAAS & AUTOMATION"),
+                    "SOFTWARE ENGINEER / SAAS & AUTOMATION"),
                 React.createElement("h1", { id: "hero-title", className: "hero-title", "aria-label": "Muhammad Muhid" },
                     React.createElement(MaskedWord, null, "MUHAMMAD"),
                     React.createElement(MaskedWord, { className: "accent" },
@@ -466,13 +466,13 @@ function Hero() {
 }
 function Marquee() {
     const set = React.createElement(React.Fragment, null,
-        React.createElement("span", null, "FULL STACK DEVELOPMENT"),
+        React.createElement("span", null, "SOFTWARE ENGINEERING"),
         React.createElement(Cross, null),
         React.createElement("span", null, "SAAS PRODUCTS"),
         React.createElement(Cross, null),
         React.createElement("span", null, "WORKFLOW AUTOMATION"),
         React.createElement(Cross, null));
-    return React.createElement("div", { className: "marquee", "aria-label": "Full stack development, SaaS products, workflow automation" },
+    return React.createElement("div", { className: "marquee", "aria-label": "Software engineering, SaaS products, workflow automation" },
         React.createElement("div", { className: "marquee-track", "aria-hidden": "true" },
             React.createElement("div", { className: "marquee-set" }, set),
             React.createElement("div", { className: "marquee-set" }, set)));
@@ -498,7 +498,7 @@ function About() {
                 React.createElement("div", { className: "currently", "data-reveal": true },
                     React.createElement("span", { className: "little-dot" }),
                     React.createElement("span", null,
-                        "Full Stack Developer at ",
+                        "Software Engineer at ",
                         React.createElement("strong", null, "Contractor Tech Support")),
                     React.createElement("a", { href: "#experience", "aria-label": "Read my experience" },
                         React.createElement(Arrow, null))))),
@@ -727,7 +727,7 @@ function Experience() {
                         "ALWAYS",
                         React.createElement("br", null),
                         React.createElement("em", null, "learning.")),
-                    React.createElement("p", null, "From WordPress websites to full stack SaaS products and automation."),
+                    React.createElement("p", null, "From WordPress websites to SaaS products and software engineering."),
                     React.createElement("a", { className: "text-link", href: profile.resume, download: true },
                         "Read the full resume ",
                         React.createElement(Arrow, null))),
@@ -802,20 +802,7 @@ function Education() {
                         React.createElement("small", null, "CNA")),
                     React.createElement("span", null,
                         "Front-End Web Development ",
-                        React.createElement("small", null, "UDEMY")))),
-            React.createElement("div", { className: "academic-projects" },
-                React.createElement("div", { className: "academic-heading" },
-                    React.createElement("h3", null, "Built while learning."),
-                    React.createElement("span", { className: "eyebrow" }, "ACADEMIC PROJECTS")),
-                academicProjects.map((item, i) => React.createElement("details", { key: item.name },
-                    React.createElement("summary", null,
-                        React.createElement("span", { className: "academic-number" },
-                            "0",
-                            i + 1),
-                        React.createElement("h4", null, item.name),
-                        React.createElement("span", { className: "eyebrow academic-tools" }, item.tools),
-                        React.createElement("span", { className: "details-icon" }, "+")),
-                    React.createElement("p", null, item.text))))));
+                        React.createElement("small", null, "UDEMY"))))));
 }
 function Contact({ motion, toggleMotion }) {
     const [copyStatus, setCopyStatus] = useState('');
