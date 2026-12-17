@@ -22,45 +22,106 @@ const migrationMetrics = [
 ];
 const projects = [
     {
-        id: 'bi', number: '01', name: 'A new foundation.\nThe same live business.', title: 'Internal BI platform migration',
-        type: 'BUSINESS SYSTEMS', year: '2026', kind: 'migration',
-        description: 'A live PHP/MySQL business intelligence platform, migrated to Next.js and Supabase without downtime.',
-        tools: ['Next.js', 'Supabase', 'Webhooks'],
-        note: 'Internal platform / private implementation',
-        context: 'Maintaining and modernizing an internal business intelligence platform as Software Engineer at Thecwaly.',
+        id: 'aisuite', number: '01', title: 'AI Suite for contractors',
+        type: 'SAAS PRODUCT', year: '2026', kind: 'product',
+        description: 'A self-serve product for painters and home-service contractors: an AI voice receptionist, speed-to-lead calls, estimates, jobs and invoices in one account.',
+        tools: ['GoHighLevel', 'Voice AI', 'SaaS mode', 'Workflows'],
+        url: 'https://contractortechsupport.com/ai-suite', note: 'contractortechsupport.com/ai-suite',
+        art: { theme: 'sand', meta: ['AI SUITE', 'SAAS / 01'], headline: ['A new lead comes in.', 'Ava calls back.'], rows: [['01', 'New lead', 'Website form or Facebook lead', 'CAPTURED'], ['02', 'Ava calls in about a minute', 'Questions answered, estimate booked', 'AUTO'], ['03', 'Estimate, job, invoice', 'Then a Google review request', 'AUTO']] },
+        context: 'A complete SaaS product for contractors, built end to end: the sales page, the checkout, the plan, and the account every customer receives after signing up.',
         contributions: [
-            'Migrated 47 tables, 28 webhooks, and 7 scheduled jobs from PHP/MySQL to Next.js and Supabase with no downtime.',
-            'Reconciled dashboard figures against the legacy system before cutover to confirm parity.',
-            'Traced silent webhook failures and blocked a proposed backfill after finding corrupt source data.',
-            'Built an admin panel for Facebook API accounts and credentials with server-side token masking.',
-            'Used AI-assisted development tools to support implementation, testing, verification, and ongoing maintenance.',
-            'Built and maintained Zapier and GoHighLevel automations feeding the data pipelines.'
+            'Built the sales page and a custom multi-step checkout that adapts its summary and wording to the plan chosen, monthly or yearly.',
+            'Configured the SaaS plan, the 14-day free trial and automatic account creation, so every purchase opens a ready-to-use account.',
+            'Set up the AI voice receptionist and a speed-to-lead workflow that texts and calls every new form lead within about a minute.',
+            'Built the field service pipeline and its workflows: estimate follow-ups, unpaid invoice reminders, review requests and recurring jobs.',
+            'Packaged the whole system into a versioned snapshot and tested it by loading it into a fresh account.',
+            'Wrote the setup guide and produced video walkthroughs for new customers.'
         ]
     },
     {
-        id: 'travel', number: '02', name: 'A digital home\nfor the next journey.', title: 'Carr World Travel',
+        id: 'salon', number: '02', title: 'SalonBooker AI',
+        type: 'SAAS PRODUCT', year: '2026', kind: 'product',
+        description: 'A booking and client system for salons and spas: AI that answers calls and DMs, online booking, reminders, a waitlist and rebooking nudges.',
+        tools: ['GoHighLevel', 'Conversation AI', 'Calendars', 'Workflows'],
+        url: 'https://contractortechsupport.com/ai-suite#spa', note: 'SalonBooker AI',
+        art: { theme: 'rose', meta: ['SALONBOOKER AI', 'SAAS / 02'], headline: ['Every chair booked.', 'Every client back.'], rows: [['01', 'Instagram DM at 11 PM', 'Answered and booked in minutes', 'AI'], ['02', 'Reminder the day before', 'With a one-tap reschedule link', 'AUTO'], ['03', 'Rebook at week 6', 'Timed to the service', 'AUTO']] },
+        context: 'A ready-made system for salons and spas, sold as its own plan with a 14-day free trial.',
+        contributions: [
+            'Designed the product and built its interactive sales page, with a live booking demo and an empty-chair revenue calculator.',
+            'Set up AI chat for Instagram, Facebook, SMS and web chat that gives starting prices, books treatments and hands the chat to staff.',
+            'Built booking, reminder, waitlist and rebooking workflows, with services that know their real duration and the staff who perform them.',
+            'Built Elara, a sample salon website, as a live demo of the booking flow.',
+            'Connected the product to the shared checkout with its own plan and trial.'
+        ]
+    },
+    {
+        id: 'gym', number: '03', title: 'GymGrow AI',
+        type: 'SAAS PRODUCT', year: '2026', kind: 'product',
+        description: 'A growth system for gyms and fitness studios: fast free-trial follow-up, waivers, class reminders, waitlists and alerts for members who stop showing up.',
+        tools: ['GoHighLevel', 'Voice AI', 'Workflows', 'Smart lists'],
+        url: 'https://contractortechsupport.com/ai-suite#gym', note: 'GymGrow AI',
+        art: { theme: 'steel', meta: ['GYMGROW AI', 'SAAS / 03'], headline: ['More trials. More members.', 'Fewer cancels.'], rows: [['01', 'Trial sign-up', 'Called within a minute', 'AUTO'], ['02', 'Class booked, waiver signed', 'Reminder before the session', 'AUTO'], ['03', '14 days without a visit', 'A friendly check-in goes out', 'ALERT']] },
+        context: 'A product for gyms and fitness studios that turns free trials into members and spots members who are about to cancel.',
+        contributions: [
+            'Built 13 workflows covering free trials, waivers, waitlists, new member check-ins, at-risk members and failed payments.',
+            'Set up smart lists that surface trials, new members and members who have gone quiet.',
+            'Designed the interactive sales page, with a churn radar demo and a trial-to-member calculator.',
+            'Added the product to the shared checkout with its own plan and 14-day free trial.'
+        ]
+    },
+    {
+        id: 'coach', number: '04', title: 'Sales Coach',
+        type: 'DESKTOP PRODUCT', year: '2026', kind: 'product',
+        description: 'A desktop app that listens to a live sales call and puts the next best line on screen, while the customer sees nothing.',
+        tools: ['Windows', 'macOS', 'Live transcription', 'AI coaching'],
+        url: 'https://salescoach.thelaywala.com/', note: 'salescoach.thelaywala.com',
+        art: { theme: 'night', meta: ['SALES COACH', 'APP / 04'], headline: ['A coach in your ear.', 'Hidden on screen-share.'], rows: [['01', 'Customer: "The price is high."', 'Heard and transcribed live', 'LIVE'], ['02', 'Coach suggests the next line', 'Shown only to you', 'TIP'], ['03', 'Call ends', 'Summary and follow-ups written', 'AUTO']] },
+        context: 'A sales product for teams that sell over Zoom, Meet, Teams or the phone.',
+        contributions: [
+            'Built live transcription of both sides of the call, on Zoom, Meet, Teams or speakerphone.',
+            'Kept the coaching panel visible only to the rep, so it never appears on a shared screen and needs no browser extension.',
+            'Added a summary after every call, with notes and follow-up actions.',
+            'Set up Solo and Pro plans with a 14-day free trial, for Windows and Mac.'
+        ]
+    },
+    {
+        id: 'bi', number: '05', title: 'Internal BI platform migration',
+        type: 'BUSINESS SYSTEMS', year: '2026', kind: 'migration',
+        description: 'A live PHP/MySQL business intelligence platform, moved to Next.js and Supabase with no downtime and every dashboard figure checked against the old system.',
+        tools: ['Next.js', 'Supabase', 'Webhooks', 'Zapier'],
+        note: 'Internal platform / private implementation',
+        context: 'Maintaining and modernizing the internal business intelligence platform as Software Engineer at Thecwaly.',
+        contributions: [
+            'Migrated 47 tables, 28 webhooks and 7 scheduled jobs from PHP/MySQL to Next.js and Supabase with no downtime.',
+            'Reconciled dashboard figures against the legacy system before cutover to confirm parity.',
+            'Traced silent webhook failures and stopped a proposed backfill after finding corrupt source data.',
+            'Built an admin panel for Facebook API accounts and credentials, with server-side token masking.',
+            'Built and maintain the Zapier and GoHighLevel automations that feed the data pipelines.'
+        ]
+    },
+    {
+        id: 'travel', number: '06', title: 'Carr World Travel',
         type: 'WEB DEVELOPMENT', year: 'WEBSITE PROJECT', kind: 'travel',
-        description: 'A WordPress website project built with Divi, Advanced Custom Fields, and custom front-end code.',
+        description: 'A travel agency website built in WordPress with Divi, Advanced Custom Fields and custom front-end code.',
         tools: ['WordPress', 'Divi', 'ACF', 'Forminator'],
         url: 'https://carrworldtravel.com', note: 'carrworldtravel.com',
-        context: 'A website project listed in my portfolio, combining WordPress tools and front-end implementation.',
+        context: 'A WordPress website that combines a visual builder with structured, editable content.',
         contributions: [
-            'Used Divi and Advanced Custom Fields within the WordPress implementation.',
-            'Worked with HTML, CSS, and JavaScript for the front end.',
-            'Included Forminator in the project toolset.'
+            'Built the site in WordPress with Divi, using Advanced Custom Fields for structured content.',
+            'Wrote custom HTML, CSS and JavaScript where the builder needed more control.',
+            'Set up the enquiry forms with Forminator.'
         ]
     },
     {
-        id: 'lesscode', number: '03', name: 'Thoughtful interfaces.\nFlexible foundations.', title: 'Lesscode',
+        id: 'lesscode', number: '07', title: 'Lesscode',
         type: 'WEB DEVELOPMENT', year: 'WEBSITE PROJECT', kind: 'lesscode',
-        description: 'A WordPress website project bringing Elementor, dynamic content, and front-end development together.',
+        description: 'A WordPress website that brings Elementor, dynamic content and custom front-end work together.',
         tools: ['WordPress', 'Elementor', 'ACF', 'JavaScript'],
         url: 'https://lesscode.io', note: 'lesscode.io',
-        context: 'A website project listed in my portfolio, using Elementor and Advanced Custom Fields.',
+        context: 'A WordPress website built with Elementor and Advanced Custom Fields.',
         contributions: [
-            'Worked with Elementor for the WordPress website implementation.',
-            'Used Advanced Custom Fields in the project.',
-            'Worked with HTML, CSS, and JavaScript for front-end development.'
+            'Built the site with Elementor and connected dynamic content through Advanced Custom Fields.',
+            'Wrote custom HTML, CSS and JavaScript for the front end.'
         ]
     },
 ];
@@ -195,8 +256,8 @@ function mountMotion(root, enabled) {
                 gsap.to(track, { x: () => -travel(), ease: 'none', scrollTrigger: {
                         refreshPriority: 50, id: 'muhid-work', trigger: '.work-section', pin: '.work-pin', start: 'top 82px', end: () => '+=' + Math.round(travel() * 1.08), scrub: .75, invalidateOnRefresh: true, anticipatePin: 1,
                         onUpdate: self => {
-                            q('.work-current')[0].textContent = String(Math.min(3, Math.floor(self.progress * 2.7) + 1)).padStart(2, '0');
-                            q('.work-meter > span')[0].style.transform = 'scaleX(' + (.33333 + self.progress * .66667) + ')';
+                            q('.work-current')[0].textContent = String(Math.min(projects.length, Math.floor(self.progress * (projects.length - .3)) + 1)).padStart(2, '0');
+                            q('.work-meter > span')[0].style.transform = 'scaleX(' + (1 / projects.length + self.progress * (1 - 1 / projects.length)) + ')';
                         },
                     } });
             }
@@ -248,7 +309,8 @@ function Arrow({ down = false, className = '' }) {
 }
 function Cross({ className = '' }) {
     return React.createElement("svg", { className: 'cross ' + className, viewBox: "0 0 60 60", fill: "none", "aria-hidden": "true" },
-        React.createElement("path", { d: "M30 2v56M2 30h56M10 10l40 40M10 50 50 10", stroke: "currentColor", strokeWidth: "7" }));
+        React.createElement("path", { d: "M30 5 55 30 30 55 5 30Z", stroke: "currentColor", strokeWidth: "6", strokeLinejoin: "round" }),
+        React.createElement("circle", { cx: "30", cy: "30", r: "6", fill: "currentColor" }));
 }
 function Button({ href, children, light = false, download = false, className = '', onClick, external = false }) {
     const props = { className: 'pill ' + (light ? 'pill-light ' : '') + className, 'data-magnetic': true, onClick };
@@ -368,7 +430,7 @@ function Hero() {
                         "More ",
                         React.createElement("em", null, "meaningful systems.")),
                     React.createElement("p", { className: "hero-description" },
-                        "I build and maintain websites, business dashboards,",
+                        "I build SaaS products, websites, business dashboards,",
                         React.createElement("br", { className: "desktop-break" }),
                         " and the automations that connect them.")),
                 React.createElement("div", { className: "hero-buttons", "data-hero-fade": true },
@@ -450,7 +512,7 @@ function MigrationArt() {
     return React.createElement("div", { className: "migration-art" },
         React.createElement("div", { className: "art-meta" },
             React.createElement("span", null, "SYSTEM / RE-ARCHITECTED"),
-            React.createElement("span", null, "01 - 03")),
+            React.createElement("span", null, "SYSTEMS / 05")),
         React.createElement("div", { className: "migration-flow" },
             React.createElement("div", { className: "old-system" },
                 React.createElement("span", { className: "eyebrow" }, "LEGACY"),
@@ -499,7 +561,7 @@ function TravelArt() {
     return React.createElement("div", { className: "travel-art" },
         React.createElement("div", { className: "art-meta" },
             React.createElement("span", null, "CARR WORLD TRAVEL"),
-            React.createElement("span", null, "WEB / 02")),
+            React.createElement("span", null, "WEB / 06")),
         React.createElement("div", { className: "travel-orbit", "aria-hidden": "true" },
             React.createElement("span", null),
             React.createElement("span", null),
@@ -522,7 +584,7 @@ function LesscodeArt() {
     return React.createElement("div", { className: "lesscode-art" },
         React.createElement("div", { className: "art-meta" },
             React.createElement("span", null, "LESSCODE.IO"),
-            React.createElement("span", null, "WEB / 03")),
+            React.createElement("span", null, "WEB / 07")),
         React.createElement("div", { className: "code-sculpture", "aria-hidden": "true" },
             React.createElement("div", { className: "code-panel code-panel-back" }, "{ }"),
             React.createElement("div", { className: "code-panel code-panel-front" },
@@ -534,6 +596,23 @@ function LesscodeArt() {
             React.createElement("br", null),
             React.createElement("span", null, "Built to respond.")),
         React.createElement("span", { className: "art-disclaimer" }, "Presentation artwork / not a website screenshot"));
+}
+function ProductArt({ art }) {
+    return React.createElement("div", { className: "product-art product-art-" + art.theme },
+        React.createElement("div", { className: "art-meta" },
+            React.createElement("span", null, art.meta[0]),
+            React.createElement("span", null, art.meta[1])),
+        React.createElement("div", { className: "pa-headline" },
+            art.headline[0],
+            React.createElement("br", null),
+            React.createElement("em", null, art.headline[1])),
+        React.createElement("div", { className: "pa-stack", "aria-hidden": "true" }, art.rows.map((row, i) => React.createElement("div", { className: "pa-row", key: row[0], style: { '--i': i } },
+            React.createElement("span", { className: "pa-k" }, row[0]),
+            React.createElement("span", null,
+                React.createElement("b", null, row[1]),
+                React.createElement("small", null, row[2])),
+            React.createElement("i", null, row[3])))),
+        React.createElement("span", { className: "art-disclaimer" }, "Presentation artwork / not a product screenshot"));
 }
 function Work({ openProject }) {
     return React.createElement("section", { className: "work-section", id: "work", "aria-labelledby": "work-title" },
@@ -548,10 +627,10 @@ function Work({ openProject }) {
                         React.createElement("span", { className: "work-current" }, "01"),
                         React.createElement("span", { className: "work-meter" },
                             React.createElement("span", null)),
-                        React.createElement("span", null, "03")))),
+                        React.createElement("span", null, String(projects.length).padStart(2, '0'))))),
             React.createElement("div", { className: "work-window" },
                 React.createElement("div", { className: "project-track" }, projects.map(project => React.createElement("article", { className: 'project-card project-' + project.kind, key: project.id },
-                    React.createElement("div", { className: "project-visual" }, project.kind === 'migration' ? React.createElement(MigrationArt, null) : project.kind === 'travel' ? React.createElement(TravelArt, null) : React.createElement(LesscodeArt, null)),
+                    React.createElement("div", { className: "project-visual" }, project.kind === 'product' ? React.createElement(ProductArt, { art: project.art }) : project.kind === 'migration' ? React.createElement(MigrationArt, null) : project.kind === 'travel' ? React.createElement(TravelArt, null) : React.createElement(LesscodeArt, null)),
                     React.createElement("div", { className: "project-copy" },
                         React.createElement("div", { className: "project-top" },
                             React.createElement("span", { className: "eyebrow" }, project.type),
